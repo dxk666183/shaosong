@@ -6,12 +6,12 @@
 
 部署 GitHub Pages 后访问：
 
-<https://dxk666183.github.io/shaosong/>
+<https://dxk666183.github.io/-/>
 
 单文件下载：
 
-- [完整单文件 HTML](https://dxk666183.github.io/shaosong/download/shaosong.html)
-- [静态网站压缩包](https://dxk666183.github.io/shaosong/download/shaosong-web.zip)
+- [完整单文件 HTML](https://dxk666183.github.io/-/download/shaosong.html)
+- [静态网站压缩包](https://dxk666183.github.io/-/download/shaosong-web.zip)
 
 ## 本地运行
 
