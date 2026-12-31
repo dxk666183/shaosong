@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#3c2c18" />
+<meta name="format-detection" content="telephone=no" />
+<title>绍宋 · 朕的建炎</title>
+<meta name="description" content="以《绍宋》为背景的第一人称叙事游戏。你是赵玖，从建炎元年（1127）应天府即位开始，一步步走完这条时间线。" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="inkVeil" class="ink-veil"></div>
+
+<!-- ================= 卷首 ================= -->
+<section id="titleScreen" class="title-screen">
+  <div class="title-frame">
+    <div class="seal-big" aria-hidden="true"><span>绍宋</span></div>
+    <h1 class="game-title">绍&nbsp;宋</h1>
+    <p class="game-sub">朕的建炎 · 第一人称叙事</p>
+    <p class="title-quote">「二圣北狩，中原陆沉。<br/>朕既醒于此身，便不肯再做那个南渡的天子。」</p>
+    <div class="title-actions">
+      <button class="btn btn-primary" id="btnNew">新 起 乾 坤</button>
+      <button class="btn" id="btnContinue">续 览 旧 档</button>
+      <button class="btn" id="btnHelp">凡 例</button>
+      <button class="btn btn-ghost" id="btnListen">试 听 雅 乐</button>
+    </div>
+    <p class="title-foot">建炎元年（1127）· 南京应天府　｜　你的每一个决定，都会写进《起居注》</p>
+  </div>
+</section>
+
+<!-- ================= 主界面 ================= -->
+<section id="game" class="game hidden">
+  <header class="topbar">
+    <div class="tb-left">
+      <div class="era" id="eraText">建炎元年</div>
+      <div class="dateplace"><span id="dateText">五月初一</span><i>·</i><span id="placeText">应天府</span></div>
+    </div>
+    <div class="tb-stats" id="statBars"></div>
+    <div class="tb-right">
+      <button class="icon-btn" id="btnNote" title="史海钩沉">史</button>
+      <button class="icon-btn" id="btnPersons" title="人物录">人</button>
+      <button class="icon-btn" id="btnLog" title="起居注">注</button>
+      <button class="icon-btn" id="btnSave" title="存档 / 读档">档</button>
+      <button class="icon-btn" id="btnSettings" title="设置">设</button>
+      <button class="icon-btn" id="btnMenu" title="回卷首">卷</button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <div class="stage-head">
+      <span class="chap" id="chapText">卷一</span>
+      <h2 class="scene-title" id="sceneTitle">—</h2>
+      <span class="mood-tag" id="moodTag"></span>
+    </div>
+
+    <div class="scroll" id="scrollArea">
+      <article class="scene-text" id="sceneText"></article>
+      <div class="panel-box hidden" id="panelBox"></div>
+      <div class="reply-box hidden" id="replyBox"></div>
+      <div class="report-box hidden" id="reportBox"></div>
+    </div>
+
+    <div class="choices" id="choices"></div>
+
+    <div class="stage-foot">
+      <button class="btn btn-small" id="btnSkip">▼ 全文</button>
+      <span class="hint" id="hintText">数字键 1–9 选择 · 空格继续 · S 存档</span>
+    </div>
+  </main>
+
+  <footer class="statusline" id="statusLine"></footer>
+</section>
+
+<!-- ================= 弹窗 ================= -->
+<div class="modal hidden" id="modal">
+  <div class="modal-card">
+    <div class="modal-head"><span id="modalTitle">—</span><button class="modal-close" id="modalClose">×</button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toasts"></div>
+
+<script src="js/data/core.js"></script>
+<script src="js/data/ch1.js"></script>
+<script src="js/data/ch2.js"></script>
+<script src="js/data/ch3.js"></script>
+<script src="js/data/ch4.js"></script>
+<script src="js/data/ch5.js"></script>
+<script src="js/data/ch6.js"></script>
+<script src="js/data/ch7.js"></script>
+<script src="js/data/ch8.js"></script>
+<script src="js/data/ch9.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/engine.js"></script>
+<script>SS.boot();</script>
+</body>
+</html>
